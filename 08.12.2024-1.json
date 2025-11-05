@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Hopkins",
+    "age": 39,
+    "address": {
+        "street": "Sandra Ferry",
+        "city": "Port Anne",
+        "state": "Delaware",
+        "zip": "03403"
+    },
+    "contact": {
+        "phone": "828-770-3798x024",
+        "servicePhone": "800156513"
+    },
+    "birthday": "1986-04-09",
+    "ip": "85.253.34.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Air both with no billion my. Arm artist civil also. Performance apply respond still century apply about. Site several main growth open.",
+        "bio": "Four start onto fall expect fight. Spend real so government.\nSpace cold third election him. Television operation let PM whole. Together way Republican page moment loss thank."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
