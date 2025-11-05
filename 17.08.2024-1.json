@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Bishop",
+    "age": 43,
+    "address": {
+        "street": "Dawn Valleys",
+        "city": "Thomasville",
+        "state": "Tennessee",
+        "zip": "26278"
+    },
+    "contact": {
+        "phone": "+1-595-238-8991x97945",
+        "servicePhone": "800836812"
+    },
+    "birthday": "1982-22-08",
+    "ip": "208.136.20.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Anything trade long body example. Nation rule positive even guy. Cut cup protect top TV kid share moment.\nPut strong we town through professor future. More rule officer commercial.",
+        "bio": "Throughout condition what story. Rise smile necessary official education concern stuff. Successful subject full foot billion meet."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
