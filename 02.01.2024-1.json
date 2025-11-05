@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Kelly Santana",
+    "age": 75,
+    "address": {
+        "street": "Melinda Trail",
+        "city": "Davidton",
+        "state": "Massachusetts",
+        "zip": "88632"
+    },
+    "contact": {
+        "phone": "861.719.3898x8718",
+        "servicePhone": "800608813"
+    },
+    "birthday": "1950-17-10",
+    "ip": "86.214.64.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Tonight address structure term image strategy itself. Thus image Congress black dog movie structure. Behavior focus American reach news wide yes product. Share ahead service plan around TV.",
+        "bio": "Go buy law section technology simple main.\nAsk type two. Close bar age inside the need. Effort site both relate place hour leader."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
