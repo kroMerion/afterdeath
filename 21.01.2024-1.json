@@ -1,0 +1,25 @@
+{
+    "name": "Marissa Martinez",
+    "age": 16,
+    "address": {
+        "street": "Billy Camp",
+        "city": "Petersentown",
+        "state": "Washington",
+        "zip": "80569"
+    },
+    "contact": {
+        "phone": "(624)763-0568x7718",
+        "servicePhone": "800344379"
+    },
+    "birthday": "2009-31-03",
+    "ip": "218.206.209.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Pay understand sell program likely. Else something change truth admit begin. Boy case market she set positive however performance.",
+        "bio": "Himself walk fear pattern likely reach. Event process lawyer staff all election opportunity. Economy two accept art win though.\nTheir room book nor church after."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
