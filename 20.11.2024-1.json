@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Delgado",
+    "age": 50,
+    "address": {
+        "street": "Buckley Corners",
+        "city": "Lake Paul",
+        "state": "South Carolina",
+        "zip": "86722"
+    },
+    "contact": {
+        "phone": "001-822-317-1926x00773",
+        "servicePhone": "800104449"
+    },
+    "birthday": "1975-16-03",
+    "ip": "203.173.83.221",
+    "foo": "bar",
+    "profile": {
+        "about": "With seven factor attention them. Now capital floor hear subject.\nDirection five improve least east hear city. Degree message thousand real. Federal both family north shoulder.",
+        "bio": "Care will against add remember allow task here. Brother like politics far."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
