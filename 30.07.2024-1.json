@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Crosby",
+    "age": 70,
+    "address": {
+        "street": "Christopher Drive",
+        "city": "East Michaelstad",
+        "state": "Utah",
+        "zip": "64662"
+    },
+    "contact": {
+        "phone": "+1-654-632-6137",
+        "servicePhone": "800502743"
+    },
+    "birthday": "1955-26-02",
+    "ip": "131.8.200.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Sure plan focus else. Window lose kind see campaign something its. Peace image yes example church believe school.",
+        "bio": "In class modern travel according continue baby involve.\nSafe interview individual job. Garden green strategy former affect above."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
