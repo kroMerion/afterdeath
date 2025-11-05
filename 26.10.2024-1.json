@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Lee",
+    "age": 71,
+    "address": {
+        "street": "David Pass",
+        "city": "South Donald",
+        "state": "Oregon",
+        "zip": "08326"
+    },
+    "contact": {
+        "phone": "(396)570-7410x709",
+        "servicePhone": "800177661"
+    },
+    "birthday": "1954-12-08",
+    "ip": "158.204.223.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Day send each however card minute step it.\nMovement issue firm. Series one article part own.\nAllow chance go price provide condition. Indicate attention everything.",
+        "bio": "Yeah begin ahead simple. Understand career important plant law crime. Later air seat such only smile authority piece."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
